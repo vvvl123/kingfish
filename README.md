@@ -20,4 +20,5 @@
 
 ## 设计资料
 
-[电路原理图](HomeMonitor_原理图.png) · [黑白原理图](HomeMonitor_BlackWhite.pdf) · [软件设计](HomeMonitor_软件设计.docx) · [元器件清单与预算](HomeMonitor_元器件清单和预算.docx)
+[电路原理图](HomeMonitor_原理图.png) · [黑白原理图](HomeMonitor_BlackWhite.pdf)
+
